@@ -50,12 +50,11 @@
   </tr>
 </table>
 
-★ ☆ ★ ☆ 
 
 <p align="center"><img width="750" src="https://github.com/user-attachments/assets/443cfe1f-3fad-4783-ab29-4dc7fa396a4f" />
 </p>
 
- _ 𝓬𝓸𝓵𝓵𝓪𝓫𝓸𝓻𝓪𝓽𝓲𝓸𝓷 𝔀𝓲𝓽𝓱 : [𝓵𝓪𝓬𝓻𝔁𝓮𝓻](https://github.com/lacrxer) _
+ _ 𝔀𝓲𝓽𝓱 : [𝓵𝓪𝓬𝓻𝔁𝓮𝓻](https://github.com/lacrxer) _
 <!--
 **Aptx-sgh/Aptx-sgh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
