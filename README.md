@@ -1,6 +1,7 @@
 <p align="center">
  
-<img width="750" src="https://github.com/user-attachments/assets/3070cb56-9ce7-4043-9b4f-8558ef907077" />
+<img width="630" src="https://github.com/user-attachments/assets/3d452548-74fa-48ef-854c-7101db2531f4" />
+
 
   </p>
   
@@ -42,7 +43,7 @@
   <img width="210" src="https://github.com/user-attachments/assets/121ab045-7098-4ae7-8013-84171b9aa11b" />
 </p>
 
-<td valign="middle" width="410">
+<td valign="middle" width="310">
 <img src="https://github.com/user-attachments/assets/1d0e34fc-1619-4d59-afb2-a783cb22580c" width="100%" alt="Right Visual"/> 
 </td>
 
@@ -51,7 +52,7 @@
 </table>
 
 
-<p align="center"><img width="750" src="https://github.com/user-attachments/assets/443cfe1f-3fad-4783-ab29-4dc7fa396a4f" />
+<p align="center"><img width="630"  src="https://github.com/user-attachments/assets/ef1a351e-69ff-4f69-bc56-4ee3521fae99" />
 </p>
 
  _ 𝔀𝓲𝓽𝓱 : [𝓵𝓪𝓬𝓻𝔁𝓮𝓻](https://github.com/lacrxer) _
